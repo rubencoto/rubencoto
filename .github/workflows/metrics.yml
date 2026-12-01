@@ -64,7 +64,7 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           filename: metrics/stars.svg
           base: ""
-          template: terminal
+          template: classic
           config_timezone: America/Costa_Rica
           plugin_stars: yes
           plugin_stars_limit: 5
@@ -77,7 +77,7 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           filename: metrics/habits.svg
           base: ""
-          template: terminal
+          template: classic
           config_timezone: America/Costa_Rica
           plugin_habits: yes
           plugin_habits_charts: yes
@@ -91,7 +91,7 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           filename: metrics/achievements.svg
           base: ""
-          template: terminal
+          template: classic
           config_timezone: America/Costa_Rica
           plugin_achievements: yes
           plugin_achievements_display: compact
@@ -116,7 +116,7 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           filename: metrics/code.svg
           base: ""
-          template: terminal
+          template: classic
           config_timezone: America/Costa_Rica
           plugin_code: yes
           plugin_code_visibility: public
@@ -130,6 +130,6 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           filename: metrics/introduction.svg
           base: "header"
-          template: terminal
+          template: classic
           config_timezone: America/Costa_Rica
           plugin_introduction: yes
