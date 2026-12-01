@@ -95,18 +95,41 @@ TypeScript**, glued together with the kind of pragmatic infra that just works.
 
 ## 📊 GitHub Pulse
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=rubencoto&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&icon_color=EC4899&title_color=EC4899&ring_color=EC4899" alt="Ruben's GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rubencoto&layout=compact&theme=radical&hide_border=true&langs_count=10&title_color=EC4899" alt="Top languages" />
-</p>
+### Isometric commit calendar
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rubencoto&theme=radical&hide_border=true&ring=EC4899&fire=F59E0B&currStreakLabel=EC4899" alt="GitHub streak" />
-</p>
+![Isometric commit calendar for rubencoto](./metrics/isocalendar.svg)
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rubencoto&bg_color=1a1a2e&color=EC4899&line=7C3AED&point=F59E0B&area=true&hide_border=true" alt="Activity graph" />
-</p>
+### Language activity
+
+![Language activity for rubencoto](./metrics/languages.svg)
+
+### Lines of code changed
+
+![Lines of code changed for rubencoto](./metrics/lines.svg)
+
+### Recently starred repositories
+
+![Recently starred repositories for rubencoto](./metrics/stars.svg)
+
+### Code habits and activity
+
+![Code habits and activity for rubencoto](./metrics/habits.svg)
+
+### Achievements
+
+![Achievements for rubencoto](./metrics/achievements.svg)
+
+### Repository traffic
+
+![Repository traffic for rubencoto](./metrics/traffic.svg)
+
+### Random code snippet
+
+![Random code snippet for rubencoto](./metrics/code.svg)
+
+### Introduction
+
+![Introduction for rubencoto](./metrics/introduction.svg)
 
 <!-- ──────────────────────────────  PROJECTS  ────────────────────────────── -->
 
@@ -124,30 +147,6 @@ TypeScript**, glued together with the kind of pragmatic infra that just works.
 </p>
 
 <p align="center"><i>🔒 <b>TuCitaOnline</b> is currently a private repo while it bakes — DM if you want a peek.</i></p>
-
-<!-- ──────────────────────────────  TROPHIES  ────────────────────────────── -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,6,20&height=2&width=100%25&section=header" alt="divider" />
-
-## 🏆 Trophy Shelf
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rubencoto&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="GitHub trophies" />
-</p>
-
-<!-- ───────────────────────────────  SNAKE  ──────────────────────────────── -->
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,6,20&height=2&width=100%25&section=header" alt="divider" />
-
-## 🐍 Watch the snake eat my contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubencoto/rubencoto/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rubencoto/rubencoto/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution grid snake" src="https://raw.githubusercontent.com/rubencoto/rubencoto/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
 
 <!-- ────────────────────────────────  QUOTE  ─────────────────────────────── -->
 
