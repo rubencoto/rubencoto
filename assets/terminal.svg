@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="178" viewBox="0 0 880 178" role="img" aria-labelledby="title desc">
+<title id="title">Ruben Coto</title><desc id="desc">Terminal prompt showing Ruben Coto, software engineer in Costa Rica.</desc>
+<rect width="880" height="178" rx="12" fill="#101715"/>
+<g font-family="ui-monospace, Consolas, monospace">
+<text x="30" y="38" font-size="17" fill="#80dda4">ruben@github<tspan fill="#9caaa2">:~$ whoami</tspan></text>
+<text x="28" y="100" font-size="48" font-weight="700" fill="#eef7ef">Ruben Coto</text>
+<text x="30" y="144" font-size="20" fill="#bfcec3">Software Engineer · Costa Rica</text>
+</g><rect x="842" y="26" width="10" height="19" fill="#80dda4"/>
+</svg>
