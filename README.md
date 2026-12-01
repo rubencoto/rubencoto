@@ -23,7 +23,7 @@ const ruben: Engineer = {
 
 ### Isometric commit calendar
 
-![Isometric commit calendar for rubencoto](./metrics/isocalendar.svg)
+<img src="./metrics/calendar-wide.svg" alt="Isometric commit calendar for rubencoto" width="100%">
 
 ### Language activity
 

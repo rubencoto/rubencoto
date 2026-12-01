@@ -39,7 +39,17 @@ def card(key, command, rows):
     ET.fromstring(xml)
     (OUT / f"{key}.svg").write_text(xml, encoding="utf8")
 
+def scale_calendar():
+    source = (OUT / "isocalendar.svg").read_text(encoding="utf8")
+    root = ET.fromstring(source)
+    if "viewBox" not in root.attrib:
+        size = f'0 0 {int(root.attrib["width"])} {int(root.attrib["height"])}'
+        source = source.replace("<svg ", f'<svg viewBox="{size}" ', 1)
+    (OUT / "calendar-wide.svg").write_text(source, encoding="utf8")
+
+
 def main():
+    scale_calendar()
     repos = [r for r in api(f"users/{USER}/repos?per_page=100") if not r["fork"] and not r["private"]]
     clock, days, languages = Counter(), Counter(), Counter()
     added = removed = 0
