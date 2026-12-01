@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="190" viewBox="0 0 720 190" role="img">
+<title>git diff --stat</title><rect width="100%" height="100%" rx="9" fill="#101715"/>
+<g font-family="Consolas,monospace" font-size="15">
+<text x="20" y="30" fill="#80dda4">$ git diff --stat</text>
+<text x="20" y="62" fill="#d6dfd8" xml:space="preserve">Last 30 days · public projects · non-merge commits</text>
+<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">Python             3,933 lines changed</text>
+<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">JSON               2,469 lines changed</text>
+<text x="20" y="137" fill="#d6dfd8" xml:space="preserve">Markdown             750 lines changed</text>
+<text x="20" y="162" fill="#d6dfd8" xml:space="preserve">YAML                  44 lines changed</text>
+</g></svg>

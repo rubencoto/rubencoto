@@ -16,7 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Isometric commit calendar
-        if: ${{ !cancelled() }}
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
           user: rubencoto
@@ -28,101 +27,7 @@ jobs:
           config_timezone: America/Costa_Rica
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-      - name: Language activity
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/languages.svg
-          base: ""
-          template: terminal
-          config_timezone: America/Costa_Rica
-          plugin_languages: yes
-          plugin_languages_sections: recently-used
-          plugin_languages_recent_days: 30
-          plugin_languages_limit: 6
-      - name: Lines of code changed
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/lines.svg
-          base: "repositories"
-          template: terminal
-          config_timezone: America/Costa_Rica
-          plugin_lines: yes
-      - name: Recently starred repositories
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/stars.svg
-          base: ""
-          template: classic
-          config_timezone: America/Costa_Rica
-          plugin_stars: yes
-          plugin_stars_limit: 5
-      - name: Code habits and activity
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/habits.svg
-          base: ""
-          template: classic
-          config_timezone: America/Costa_Rica
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          plugin_habits_facts: yes
-      - name: Achievements
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/achievements.svg
-          base: ""
-          template: classic
-          config_timezone: America/Costa_Rica
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-      - name: Repository traffic
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/traffic.svg
-          base: "repositories"
-          template: terminal
-          config_timezone: America/Costa_Rica
-          plugin_traffic: yes
-      - name: Random code snippet
-        if: ${{ !cancelled() }}
-        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
-        with:
-          user: rubencoto
-          token: ${{ secrets.METRICS_TOKEN || github.token }}
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          filename: metrics/code.svg
-          base: ""
-          template: classic
-          config_timezone: America/Costa_Rica
-          plugin_code: yes
-          plugin_code_visibility: public
-          plugin_code_lines: 12
       - name: Introduction
-        if: ${{ !cancelled() }}
         uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6
         with:
           user: rubencoto
@@ -133,3 +38,22 @@ jobs:
           template: classic
           config_timezone: America/Costa_Rica
           plugin_introduction: yes
+
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Render public activity cards
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          READ_TRAFFIC: ${{ secrets.METRICS_TOKEN && '1' || '0' }}
+        run: python .github/scripts/profile_cards.py
+      - name: Publish activity cards
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add metrics/
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public profile activity"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
