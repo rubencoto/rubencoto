@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="215" viewBox="0 0 720 215" role="img">
-<title>ExosBank / ClientTransfer.tsx</title><rect width="100%" height="100%" rx="9" fill="#101715"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" role="img">
+<title>ExosBank / ClientAccounts.tsx</title><rect width="100%" height="100%" rx="9" fill="#101715"/>
 <g font-family="Consolas,monospace" font-size="15">
-<text x="20" y="30" fill="#80dda4">$ ExosBank / ClientTransfer.tsx</text>
-<text x="20" y="62" fill="#d6dfd8" xml:space="preserve">export function ClientTransfer({ clientId }: ClientTransferProps) {</text>
-<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">  const [fromAccount, setFromAccount] = useState(&#x27;&#x27;);</text>
-<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">  const [toAccount, setToAccount] = useState(&#x27;&#x27;);</text>
-<text x="20" y="137" fill="#d6dfd8" xml:space="preserve">  const [amount, setAmount] = useState(&#x27;&#x27;);</text>
-<text x="20" y="162" fill="#d6dfd8" xml:space="preserve">  const [description, setDescription] = useState(&#x27;&#x27;);</text>
-<text x="20" y="187" fill="#d6dfd8" xml:space="preserve">  const [showSuccess, setShowSuccess] = useState(false);</text>
+<text x="20" y="30" fill="#80dda4">$ ExosBank / ClientAccounts.tsx</text>
+<text x="20" y="62" fill="#d6dfd8" xml:space="preserve">export function ClientAccounts({ clientId }: ClientAccountsProps) {</text>
+<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">  const clientAccounts = mockAccounts.filter(a =&gt; a.clientId ===</text>
+<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">clientId);</text>
+<text x="20" y="137" fill="#d6dfd8" xml:space="preserve"></text>
+<text x="20" y="162" fill="#d6dfd8" xml:space="preserve">  const getAccountTypeBadge = (type: string) =&gt; {</text>
+<text x="20" y="187" fill="#d6dfd8" xml:space="preserve">    const colors = {</text>
+<text x="20" y="212" fill="#d6dfd8" xml:space="preserve">      debit: &#x27;bg-emerald-100 text-emerald-800 hover:bg-emerald-100&#x27;,</text>
 </g></svg>
