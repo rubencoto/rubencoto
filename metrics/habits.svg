@@ -3,7 +3,7 @@
 <g font-family="Consolas,monospace" font-size="15">
 <text x="20" y="30" fill="#80dda4">$ git log --date=local</text>
 <text x="20" y="62" fill="#d6dfd8" xml:space="preserve">Last 30 days · public projects · non-merge commits</text>
-<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">18 commits</text>
-<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">Most active day   Monday</text>
+<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">8 commits</text>
+<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">Most active day   Tuesday</text>
 <text x="20" y="137" fill="#d6dfd8" xml:space="preserve">Peak local hour   17:00 (Costa Rica)</text>
 </g></svg>

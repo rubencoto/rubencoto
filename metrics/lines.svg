@@ -3,6 +3,6 @@
 <g font-family="Consolas,monospace" font-size="15">
 <text x="20" y="30" fill="#80dda4">$ git log --numstat</text>
 <text x="20" y="62" fill="#d6dfd8" xml:space="preserve">Last 30 days · public projects · non-merge commits</text>
-<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">+ 4,695 lines added</text>
-<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">- 2,584 lines removed</text>
+<text x="20" y="87" fill="#d6dfd8" xml:space="preserve">+ 62 lines added</text>
+<text x="20" y="112" fill="#d6dfd8" xml:space="preserve">- 18 lines removed</text>
 </g></svg>
